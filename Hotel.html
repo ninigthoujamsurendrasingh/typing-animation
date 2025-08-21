@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=home" />
+
+
+    <style>
+        body{
+            background-image: url(images/1.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .material-symbols-outlined{
+         text-decoration: none;
+         background-color: black;
+         color: white;
+        }
+        .material-symbols-outlined:hover {
+            background-color: white;
+            color: black;
+            scale: 1.2;
+            transition: 1s;
+        }
+        header{
+            position: fixed;
+            width: 100%;
+            padding: 2%;
+            background-color: #800000c1;
+            text-align: center;
+            border-radius: 3%;
+        }
+        nav .department {
+            /* background-color: aqua; */
+            padding: 0;
+            gap: 2%;
+            color: #0871ce7c;
+            display: inline-flex;
+            list-style: none;
+            text-decoration: none;
+            justify-content: center;
+            
+        }
+        .nav .department:hover {
+            background-color: white;
+            color: black;
+            scale: 1.2;
+            transition: 1s;
+        }
+        .noti {
+            font-family: 'Courier New';
+            background-color: #d6d1cc9d;
+            top: 45%;
+            left: 12%;
+            color: #a73129;
+            width: 10%;
+            position: absolute;
+            display: flex;
+        
+        }
+        .pnoti {
+            font-family: 'Courier New';
+            width: 20%;
+            height: 10%;
+            overflow: auto;
+            position: absolute;
+            top: 50%;
+            background-color: #a73129;
+            color: aliceblue;
+            border-radius: 12px;
+            padding: 5px;
+        }
+        .feed {
+            background-color: #d6d1cc9d;
+            top: 50%;
+            left: 30%;
+            color: #a73129;
+            width: 12%;
+            position: absolute;
+            display: flex;
+        }
+
+        .fp{
+            font-family: 'Courier New';
+            width: 20%;
+            height: 10%;
+            position: absolute;
+            top: 55%;
+            background-color: #a73129;
+            color: aliceblue;
+            border-radius: 12px;
+            padding: 5px;
+            left: 30%;
+            overflow: auto;
+        }
+
+        .fp:hover{
+            background-color: white;
+            color: black;
+            scale: 1.2;
+            white-space: nowrap;
+            animation: wrap 4s steps(50) forwards;
+        }
+        @keyframes wrap{
+            from {
+                width: 0;
+            }
+            to{
+                width: 45%;
+            }
+        }
+        .ads {
+            background-color: #d6d1cc9d;
+            position: absolute;
+            margin: 12px;
+            top: 60%;
+            left: 75%;
+            color: #a73129;
+            width: 6%;
+            font-size: .8rem;
+            
+        }
+        .ads li {
+            list-style: none;
+            text-decoration: none;
+            
+            padding: 7px;
+            color: aliceblue;
+        }
+
+        .qchart {
+            padding: 2%;
+            border-radius: 50%;
+            margin: 0;
+            position: absolute;
+            background-color: yellow;
+            bottom: 2%;
+            right: 6%;
+            color:red ;
+        }
+        .qchart:hover{
+            background-color: green;
+            color: aliceblue;
+            scale: 1.3;
+            transition: .3s;
+            border: black solid;
+        }
+        
+        .copy {
+            padding: 0.7%;
+            margin: 0;
+            background-color: #a73129;
+            position: absolute;
+            bottom: 10%;
+            left: 12%;
+            width: 30%;
+            border-radius: 12px;
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <h1>The name Hotel,abcd,</h1> <!-- Name of the hotel wit logo or name and logo goes to right top coner-->
+        <a href="#"><span class="material-symbols-outlined">
+home
+</span></a>
+        <nav>
+         <ul class="department" style="text-decoration: none;"><!-- List of different type of department when click the dep. need to ask user and password after access his department-->
+            
+            <li style="background-color: #4b6060eb"><a href="front">Front Office</a></li>
+            <li style="background-color: #4b6060eb"><a href="fnb">Food and Beverages Sevices</a></li>
+            <li style="background-color: #4b6060eb"><a href="hk">Housekeeping</a></li>
+            <li style="background-color: #4b6060eb"><a href="kit">Kitchin</a></li>
+            <li style="background-color: #4b6060eb"><a href="sect">Security</a></li>
+            <li style="background-color: #4b6060eb"><a href="snm">Sales and Marketing</a></li>
+            <li style="background-color: #4b6060eb"><a href="it">IT</a></li>
+            <li style="background-color: #4b6060eb"><a href="business">Buiness</a></li>
+            <li style="background-color: #4b6060eb"><a href="hr">HR</a></li>
+            <li style="background-color: #4b6060eb"><a href="account">Account</a></li>
+            <li style="background-color: #4b6060eb"><a href="purc">Purchesh</a></li>
+            <li style="background-color: #4b6060eb"><a href="store">Store</a></li>
+         </ul>
+        </nav>
+    </header>
+    <section> 
+        <main>
+           <h3 class="noti">Notice</h3> <!-- latest information for all the staff-->
+              <p class="pnoti">This is inform to all the staff that coming sunday i.e 12-12-12 has Town Hall Meeting at qwe Hall at 2:30 PM, So, all the staff are request to present this meeting <br>
+                sd/- <br>HR(asf)
+              </p>
+             
+            <h3 class="feed">Feedback</h3> <!-- this is for latest feedback-->
+              <p class="fp">Feedback from mr. xyz <br>All the staff are well maiten despline <br>
+                From Mrs.abk <br> I have been staying for 3 days this hotel,the room service staff are are very honest, mainly lkj,ooi etc</p>
+        </main>     
+        <aside>
+            <h6 class="ads">Today Booking room 
+                <ul>
+                    <li><a href="101">101,</a></li> <!-- this show room detail i.e who is check in -->
+                    <li><a href="506">506,</a></li>
+                    <li><a href="210">210,</a></li>
+                    <li><a href="404">*404</a></li>
+                </ul>    
+            </h6>
+        </aside>   
+    </section>
+    <footer>
+        <h6 class="qchart">Quick Chart</h6> <!-- any query regarding this website-->
+        <p class="copy" ><img src="images/copyright_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="copy right">copyright the name Hotel,abcd.
+        This is develop by voxxdev-3027(ningthoujam surendra singh)</p>
+    </footer>
+</body>
+</html>

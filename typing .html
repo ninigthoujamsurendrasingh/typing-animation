@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Animati0on using css</title>
+
+    <style>
+        .wrap {
+            place-content: center;
+            display: grid;
+            
+
+        }
+        .typing{
+            font-size: 2em;
+            font-family: cursive;
+            overflow: hidden;
+            white-space: nowrap;
+            animation: typing 4s steps(50) forwards,
+                        blink 2s step-end infinite;
+                        animation-iteration-count: infinite;
+                        background-color: aqua;
+        }
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%
+            }
+        }
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="typing">This is a typing animation u HTML and CSS only</div>
+    </div>
+</body>
+</html>
